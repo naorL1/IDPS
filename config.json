@@ -1,0 +1,9 @@
+{
+  "trusted_dns": {
+    "google.com": ["142.250.", "172.217.", "8.8.8.8", "1.1.1.1", "192.168.1."]
+  },
+  "thresholds": {
+    "arp_spoof_limit": 5,
+    "dns_poison_limit": 5
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\naor\\source\\repos\\Magshimim\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{456AC24A-A7C0-4E57-B08B-C3B6FBD85C41}|repos.pyproj|C:\\Users\\naor\\source\\repos\\Magshimim\\database.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{456AC24A-A7C0-4E57-B08B-C3B6FBD85C41}|repos.pyproj|solutionrelative:database.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456AC24A-A7C0-4E57-B08B-C3B6FBD85C41}|repos.pyproj|C:\\Users\\naor\\source\\repos\\Magshimim\\content_filter.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{456AC24A-A7C0-4E57-B08B-C3B6FBD85C41}|repos.pyproj|solutionrelative:content_filter.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456AC24A-A7C0-4E57-B08B-C3B6FBD85C41}|repos.pyproj|C:\\Users\\naor\\source\\repos\\Magshimim\\attacker.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{456AC24A-A7C0-4E57-B08B-C3B6FBD85C41}|repos.pyproj|solutionrelative:attacker.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456AC24A-A7C0-4E57-B08B-C3B6FBD85C41}|repos.pyproj|C:\\Users\\naor\\source\\repos\\Magshimim\\analyzer.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{456AC24A-A7C0-4E57-B08B-C3B6FBD85C41}|repos.pyproj|solutionrelative:analyzer.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456AC24A-A7C0-4E57-B08B-C3B6FBD85C41}|repos.pyproj|C:\\Users\\naor\\source\\repos\\Magshimim\\main.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{456AC24A-A7C0-4E57-B08B-C3B6FBD85C41}|repos.pyproj|solutionrelative:main.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "database.py",
+              "DocumentMoniker": "C:\\Users\\naor\\source\\repos\\Magshimim\\database.py",
+              "RelativeDocumentMoniker": "database.py",
+              "ToolTip": "C:\\Users\\naor\\source\\repos\\Magshimim\\database.py",
+              "RelativeToolTip": "database.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEbSURBVDhPrZMhj8JAEIVfL5tcBbICuWJFRUVFf8Bq\u002BkOQCAQSuRJcTSWCP3DpD6jBIdtkxcqVCAQIknfm4K4USIB7yTOTvG8yk5ngdBwRL0p8fgE/gJd8Oo74cU19Vh2Acw7OOdR1jclkAgAQQiDPc1RVhaZpUBQFoii6ZDoAKSXW6zXatsVyuYTWGsYYrFYrbDYblGWJLMsghPgN/d0BSWqtGccxD4cDx\u002BMxd7sdF4tFb/7zDnoA7z33\u002Bz299wzDkN57zmazXvguYDqdUmtNIQQB0BhDay3TNKVSivP5nIPB4D5AStnpMhwOud1ueZa1lkqp2wAp5aXztZMkYZIknVoP8Kz//5BI3vQjdQBBENz0I709QvDOOwPAN6iaAPhuZ1ByAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-04-14T21:56:52.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "content_filter.py",
+              "DocumentMoniker": "C:\\Users\\naor\\source\\repos\\Magshimim\\content_filter.py",
+              "RelativeDocumentMoniker": "content_filter.py",
+              "ToolTip": "C:\\Users\\naor\\source\\repos\\Magshimim\\content_filter.py",
+              "RelativeToolTip": "content_filter.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEbSURBVDhPrZMhj8JAEIVfL5tcBbICuWJFRUVFf8Bq\u002BkOQCAQSuRJcTSWCP3DpD6jBIdtkxcqVCAQIknfm4K4USIB7yTOTvG8yk5ngdBwRL0p8fgE/gJd8Oo74cU19Vh2Acw7OOdR1jclkAgAQQiDPc1RVhaZpUBQFoii6ZDoAKSXW6zXatsVyuYTWGsYYrFYrbDYblGWJLMsghPgN/d0BSWqtGccxD4cDx\u002BMxd7sdF4tFb/7zDnoA7z33\u002Bz299wzDkN57zmazXvguYDqdUmtNIQQB0BhDay3TNKVSivP5nIPB4D5AStnpMhwOud1ueZa1lkqp2wAp5aXztZMkYZIknVoP8Kz//5BI3vQjdQBBENz0I709QvDOOwPAN6iaAPhuZ1ByAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-04-14T21:56:52.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "analyzer.py",
+              "DocumentMoniker": "C:\\Users\\naor\\source\\repos\\Magshimim\\analyzer.py",
+              "RelativeDocumentMoniker": "analyzer.py",
+              "ToolTip": "C:\\Users\\naor\\source\\repos\\Magshimim\\analyzer.py",
+              "RelativeToolTip": "analyzer.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEbSURBVDhPrZMhj8JAEIVfL5tcBbICuWJFRUVFf8Bq\u002BkOQCAQSuRJcTSWCP3DpD6jBIdtkxcqVCAQIknfm4K4USIB7yTOTvG8yk5ngdBwRL0p8fgE/gJd8Oo74cU19Vh2Acw7OOdR1jclkAgAQQiDPc1RVhaZpUBQFoii6ZDoAKSXW6zXatsVyuYTWGsYYrFYrbDYblGWJLMsghPgN/d0BSWqtGccxD4cDx\u002BMxd7sdF4tFb/7zDnoA7z33\u002Bz299wzDkN57zmazXvguYDqdUmtNIQQB0BhDay3TNKVSivP5nIPB4D5AStnpMhwOud1ueZa1lkqp2wAp5aXztZMkYZIknVoP8Kz//5BI3vQjdQBBENz0I709QvDOOwPAN6iaAPhuZ1ByAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-04-14T21:56:51.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "attacker.py",
+              "DocumentMoniker": "C:\\Users\\naor\\source\\repos\\Magshimim\\attacker.py",
+              "RelativeDocumentMoniker": "attacker.py",
+              "ToolTip": "C:\\Users\\naor\\source\\repos\\Magshimim\\attacker.py",
+              "RelativeToolTip": "attacker.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEbSURBVDhPrZMhj8JAEIVfL5tcBbICuWJFRUVFf8Bq\u002BkOQCAQSuRJcTSWCP3DpD6jBIdtkxcqVCAQIknfm4K4USIB7yTOTvG8yk5ngdBwRL0p8fgE/gJd8Oo74cU19Vh2Acw7OOdR1jclkAgAQQiDPc1RVhaZpUBQFoii6ZDoAKSXW6zXatsVyuYTWGsYYrFYrbDYblGWJLMsghPgN/d0BSWqtGccxD4cDx\u002BMxd7sdF4tFb/7zDnoA7z33\u002Bz299wzDkN57zmazXvguYDqdUmtNIQQB0BhDay3TNKVSivP5nIPB4D5AStnpMhwOud1ueZa1lkqp2wAp5aXztZMkYZIknVoP8Kz//5BI3vQjdQBBENz0I709QvDOOwPAN6iaAPhuZ1ByAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-22T20:49:53.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "main.py",
+              "DocumentMoniker": "C:\\Users\\naor\\source\\repos\\Magshimim\\main.py",
+              "RelativeDocumentMoniker": "main.py",
+              "ToolTip": "C:\\Users\\naor\\source\\repos\\Magshimim\\main.py",
+              "RelativeToolTip": "main.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEbSURBVDhPrZMhj8JAEIVfL5tcBbICuWJFRUVFf8Bq\u002BkOQCAQSuRJcTSWCP3DpD6jBIdtkxcqVCAQIknfm4K4USIB7yTOTvG8yk5ngdBwRL0p8fgE/gJd8Oo74cU19Vh2Acw7OOdR1jclkAgAQQiDPc1RVhaZpUBQFoii6ZDoAKSXW6zXatsVyuYTWGsYYrFYrbDYblGWJLMsghPgN/d0BSWqtGccxD4cDx\u002BMxd7sdF4tFb/7zDnoA7z33\u002Bz299wzDkN57zmazXvguYDqdUmtNIQQB0BhDay3TNKVSivP5nIPB4D5AStnpMhwOud1ueZa1lkqp2wAp5aXztZMkYZIknVoP8Kz//5BI3vQjdQBBENz0I709QvDOOwPAN6iaAPhuZ1ByAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-22T20:48:40.709Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
